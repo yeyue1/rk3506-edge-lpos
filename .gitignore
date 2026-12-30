@@ -1,0 +1,25 @@
+# Build outputs & binaries
+build_out/
+build*/
+linux/build*/
+*.o
+*.a
+*.elf
+*.img
+*.bin
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Temporary captured traces (keep docs/sample_live_*.perfetto-trace showcase files)
+docs/traces/
+
+# Editor / OS junk
+.vscode/
+*.swp
+*.tmp
+.DS_Store
+Thumbs.db

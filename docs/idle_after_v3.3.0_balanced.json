@@ -1,0 +1,66 @@
+{
+  "label": "v3.3.0-balanced-idlecap",
+  "timestamp": "2026-12-30T19:45:55",
+  "window_s": 20.19,
+  "cpu_pct": {
+    "user": 0.46,
+    "system": 1.57,
+    "iowait": 0.03,
+    "irq": 0.0,
+    "softirq": 0.0,
+    "idle": 97.94
+  },
+  "irq_total_per_s": 138.06,
+  "top_irqs_per_s": {
+    "27": 84.21,
+    "IPI3": 29.27,
+    "71": 12.68,
+    "64": 3.27,
+    "68": 3.27,
+    "IPI5": 2.53,
+    "69": 1.19,
+    "IPI2": 0.74,
+    "70": 0.5,
+    "61": 0.4
+  },
+  "daemons": {
+    "lpos_powerd": {
+      "pid": 3283,
+      "utime_ticks": 3,
+      "stime_ticks": 12,
+      "cpu_pct_of_one_core": 0.74,
+      "voluntary_ctxt_per_s": 12.78,
+      "nonvoluntary_ctxt_per_s": 0.79
+    },
+    "lpos_telemetryd": {
+      "pid": 3288,
+      "utime_ticks": 21,
+      "stime_ticks": 67,
+      "cpu_pct_of_one_core": 4.36,
+      "voluntary_ctxt_per_s": 18.23,
+      "nonvoluntary_ctxt_per_s": 3.42
+    }
+  },
+  "time_in_state_delta": {
+    "600000": 611,
+    "800000": 0,
+    "1008000": 1264,
+    "1200000": 145,
+    "1296000": 0,
+    "1416000": 0,
+    "1512000": 0,
+    "1608000": 0
+  },
+  "suspend_stats_delta": {
+    "success": 0,
+    "fail": 0,
+    "failed_freeze": 0,
+    "failed_prepare": 0,
+    "failed_suspend": 0,
+    "failed_suspend_late": 0,
+    "failed_suspend_noirq": 0,
+    "failed_resume": 0,
+    "failed_resume_early": 0,
+    "failed_resume_noirq": 0
+  }
+}

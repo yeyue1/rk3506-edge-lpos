@@ -1,0 +1,11 @@
+--- a/rk3506g-evm-nand-amp.dtsi
++++ b/rk3506g-evm-nand-amp.dtsi
+@@ -18,7 +18,7 @@
+ 			<&cru SCLK_UART1>, <&cru PCLK_UART1>,
+ 			/*<&cru SCLK_UART2>, <&cru PCLK_UART2>,
+ 			<&cru CLK_I2C2>, <&cru PCLK_I2C2>,*/
+-			<&cru PCLK_TIMER>, <&cru CLK_TIMER0_CH5>,
++			<&cru PCLK_TIMER>, <&cru CLK_TIMER0_CH3>, <&cru CLK_TIMER0_CH4>, <&cru CLK_TIMER0_CH5>,
+ 			<&cru PCLK_INTMUX>;
+ 
+ 		pinctrl-names = "default";

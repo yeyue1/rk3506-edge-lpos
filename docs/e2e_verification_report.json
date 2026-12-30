@@ -1,0 +1,319 @@
+{
+  "project": "rk3506-edge-lpos",
+  "version": "3.3.0",
+  "timestamp": "2026-12-30T19:56:16",
+  "build_metadata": {
+    "lpos_version": "3.3.0",
+    "collected_at": "2026-12-30T19:56:16",
+    "kernel_uname": "Linux rk3506-buildroot 6.1.118-lp #9 SMP PREEMPT Fri Dec 25 19:41:58 CST 2026 armv7l GNU/Linux",
+    "board_binaries_sha256": [
+      "041d1e721ce261b0e36100e75300dfb753cee2f0d41183c6bf24a47c44ca43e9  /userdata/lpos/bin/lpos_powerd",
+      "d9d9b0b6ee088c668370365147d2681bf8a41f2f7465dd470ece5dae4278a163  /userdata/lpos/bin/lpos_telemetryd",
+      "616f72e95e719b26210131d8cdba029a2509b2d2b2ca0d75eda3c38835229713  /userdata/lpos/bin/lpos-ctl",
+      "a2c23559018ce0ea398f0a63d13ecc2283e07cfbb212d27629f3ec308092c15b  /userdata/lpos/bin/lpos_bench",
+      "f2da9f89360af25ccc6eaab9bffb246874c7e3a4673143020934e98466b266f2  /userdata/lpos/bin/test_lpos_units"
+    ],
+    "daemon_pids": "3008 3013",
+    "m0_shmem": {
+      "magic": "0x4C504F53",
+      "proto_ver": 3,
+      "boot_stage": 7
+    },
+    "m0_boot_id": 1513424389,
+    "host_source_digest": "82814f79a368634c"
+  },
+  "passed": 14,
+  "total": 14,
+  "results": [
+    {
+      "id": "E2E-1",
+      "title": "板端 ARMv7 C 单元与故障注入测试套件 (>=26 项)",
+      "passed": true,
+      "duration_s": 1.08,
+      "evidence": {
+        "summary": "55/55 passed on ARMv7 Cortex-A7 (incl. bitflip/failover/EISDIR/sync-fail/restart/lease_id fault tests)"
+      }
+    },
+    {
+      "id": "E2E-2",
+      "title": "双守护进程健康度、版本号与 TSDB 写健康快照",
+      "passed": true,
+      "duration_s": 0.24,
+      "evidence": {
+        "version": "3.3.0",
+        "a7_freq_khz": 600000,
+        "vdd_arm_uv": 898860,
+        "a7_temp_mc": 39406,
+        "m0_temp_mc": 39400,
+        "tsdb_dir": "/mnt/sdcard/lpos/tsdb",
+        "tsdb_using_fallback": false,
+        "tsdb_records": 39293,
+        "tsdb_write_errors": 0,
+        "tsdb_healthy": true
+      }
+    },
+    {
+      "id": "E2E-3",
+      "title": "M0 v3 协议 (boot_id/timer_irqs)、片上结温与 GPIO0_B7 脉冲",
+      "passed": true,
+      "duration_s": 0.5,
+      "evidence": {
+        "shmem_magic": "0x4C504F53",
+        "proto_ver": 3,
+        "m0_boot_id": 1513424389,
+        "m0_ticks_s": 8161,
+        "m0_temp_mc": 40000,
+        "m0_temp_raw": 528,
+        "rtt_us": 284,
+        "wake_pulses": 42,
+        "crc_errors": 0,
+        "wfi_loops": 9359,
+        "timer_irqs": 3926,
+        "ring_overwrites": 95
+      }
+    },
+    {
+      "id": "E2E-4",
+      "title": "真实 DVFS 调频调压与 CPU 多核热插拔档位切换",
+      "passed": true,
+      "duration_s": 2.02,
+      "evidence": {
+        "note": "power_mw_est values are DVFS model estimates, not external multimeter readings",
+        "ECO": {
+          "cores": 1,
+          "freq_khz": 600000,
+          "uv": 898860,
+          "pw_mw_est": 158
+        },
+        "PERFORMANCE": {
+          "cores": 3,
+          "freq_khz": 1608000,
+          "uv": 1072810,
+          "pw_mw_est": 279
+        },
+        "BALANCED": {
+          "cores": 3,
+          "max_khz": 1200000,
+          "uv": 898860,
+          "pw_mw_est": 214
+        }
+      }
+    },
+    {
+      "id": "E2E-5",
+      "title": "故障注入 #1：Wakelock 泄漏 8 秒自动熔断回收",
+      "passed": true,
+      "duration_s": 10.04,
+      "evidence": {
+        "reclaims_before": 0,
+        "reclaims_after": 1,
+        "kernel_lock_cleared": true
+      }
+    },
+    {
+      "id": "E2E-6",
+      "title": "故障注入 #2：高温限频、压测拦截与滞回自动恢复",
+      "passed": true,
+      "duration_s": 4.09,
+      "evidence": {
+        "throttled_cores": 1,
+        "throttled_freq_khz": 600000,
+        "bench_refused_under_thermal": true,
+        "recovered_state": "ACTIVE",
+        "recovered_cores": 3
+      }
+    },
+    {
+      "id": "E2E-7",
+      "title": "故障注入 #3：M0 高温告警、唤醒脉冲与去重 WAL 落盘",
+      "passed": true,
+      "duration_s": 0.32,
+      "evidence": {
+        "m0_alert_count": 13,
+        "m0_wake_pulses": 43,
+        "drained_count": 48,
+        "tsdb_alert_sample": {
+          "boot_ms": 8174395,
+          "tick_s": 8178,
+          "temp_raw": 528,
+          "temp_mc": 84500,
+          "flags": 18,
+          "boot_id": 1513424389,
+          "sample_seq": 3933
+        }
+      }
+    },
+    {
+      "id": "E2E-8",
+      "title": "OP-TEE 深睡 + M0 相位对齐定时 + COM7 gpio0_b7 硬件唤醒关联核验",
+      "passed": true,
+      "duration_s": 13.18,
+      "evidence": {
+        "sleep_result": {
+          "ok": true,
+          "suspend_ok": true,
+          "result": 0,
+          "cycle": 1,
+          "duration_ms": 6139,
+          "require_m0": true,
+          "m0_armed_ok": true,
+          "m0_armed_s": 6,
+          "m0_disarmed_ok": true,
+          "sleep_record_persisted": true,
+          "data_commit_ok": true,
+          "m0_ticks_before": 8179,
+          "m0_ticks_after": 8185,
+          "m0_elapsed_ms": 6263,
+          "m0_clock_advanced": true,
+          "m0_survived": true,
+          "m0_timer_irqs_delta": 3,
+          "m0_wake_pulses_delta": 1,
+          "m0_pulse_fired": true,
+          "wakeup_hint": "m0_gpio0_b7",
+          "pre_drain_ok": true,
+          "pre_drained": 0,
+          "post_drain_ok": true,
+          "m0_samples_drained": 2,
+          "m0_valid_temp_samples": 0,
+          "m0_stale_samples": 2,
+          "post_state": "ACTIVE",
+          "suspend_success": 27,
+          "suspend_fail": 0,
+          "sleep_fail_cnt": 0,
+          "last_sleep_fail": ""
+        },
+        "optee_com7_gpio0_b7_verified": true,
+        "optee_com7_wakeup_lines": [
+          "wakeup-en: gpio0_int, gpio1_shadow_int, uart0_int, usb0_det_int, usb1_det_int, pmu_timeout_int",
+          "wakeup-pmu: gpio0_int",
+          "wakeup-gpio: gpio0_b7",
+          "wakeup-irq: 32"
+        ],
+        "m0_ticks_before": 8178,
+        "m0_ticks_after": 8185,
+        "m0_elapsed_ms": 6263,
+        "m0_valid_temp_samples": 0,
+        "m0_stale_samples": 2,
+        "tsdb_total_records": 39388
+      }
+    },
+    {
+      "id": "E2E-9",
+      "title": "AUTO_DOZE 完整自动状态机 (ACTIVE→ECO→IDLE_PENDING→DEEP_DOZE→MAINTENANCE)",
+      "passed": true,
+      "duration_s": 23.11,
+      "evidence": {
+        "auto_cycles_before": 0,
+        "auto_cycles_after": 1,
+        "last_sleep_ms": 5239,
+        "next_sleep_backoff_s": 8,
+        "post_wake_state": "MAINTENANCE"
+      }
+    },
+    {
+      "id": "E2E-10",
+      "title": "JobScheduler 弹性窗合并、真实 tsdb_flush 与跨深睡 CLOCK_BOOTTIME 到期",
+      "passed": true,
+      "duration_s": 15.32,
+      "evidence": {
+        "batch_executed_jobs": "sensor+storage+report",
+        "batch_coalesced_saved": 2,
+        "tsdb_flush_exec_ok": 5,
+        "exec_fail": 0,
+        "boottime_cross_sleep_run_count": 2,
+        "overdue_runs": 2,
+        "wakeup_saving_pct": 40.0
+      }
+    },
+    {
+      "id": "E2E-11",
+      "title": "类 Android BatteryStats 真实负载进程级耗电归因",
+      "passed": true,
+      "duration_s": 8.82,
+      "evidence": {
+        "note": "energy_mj attributed from model_estimate power",
+        "diagnosis_zh": "最高动态耗电进程: lpos_bench (PID 3639), 占动态能耗 90.3% (2054.2 mJ, CPU 12670 ms)",
+        "lpos_bench_entry": {
+          "pid": 3639,
+          "comm": "lpos_bench",
+          "alive": false,
+          "cpu_ms": 12670,
+          "cpu_pct": 0.0,
+          "ctxt_switches": 358,
+          "vm_rss_kb": 664,
+          "energy_mj": 2054.25,
+          "share_pct": 90.3
+        },
+        "total_energy_mj": 3631.49,
+        "cpu_energy_mj": 2273.93
+      }
+    },
+    {
+      "id": "E2E-12",
+      "title": "Wakeup Storm 差分中断诊断与 BlackBox THERMAL_TRIP 精确核验",
+      "passed": true,
+      "duration_s": 4.08,
+      "evidence": {
+        "auto_frozen_bundle": {
+          "id": 169,
+          "filename": "bb_0169_THERMAL_TRIP.json",
+          "reason": "THERMAL_TRIP",
+          "size_bytes": 5206
+        },
+        "verified_reason": "THERMAL_TRIP",
+        "bundle_frame_count": 30,
+        "diag_status": "CRITICAL",
+        "top_irq": {
+          "irq": "27",
+          "name": "GIC-0 27 Level arch_timer",
+          "rate_s": 89,
+          "delta_60s": 25830
+        }
+      }
+    },
+    {
+      "id": "E2E-13",
+      "title": "外设 Runtime PM、网口统一防抖与 UART0 串口提前硬件唤醒+自动撤防",
+      "passed": true,
+      "duration_s": 21.21,
+      "evidence": {
+        "restored_peripherals": [
+          "eth0",
+          "usb_host1",
+          "rga2",
+          "usb2_phy"
+        ],
+        "eth0_eco_outcome": "linked_kept_up",
+        "eth0_carrier_state": "linked",
+        "sdmmc_residency_pct": 98.3,
+        "rga2_status": "suspended",
+        "usb_wakeup_toggle_verified": true,
+        "uart0_real_hw_wakeup_verified": true,
+        "uart0_wake_duration_ms": 3802
+      }
+    },
+    {
+      "id": "E2E-14",
+      "title": "v3.3 低功耗子系统：EM 驻留表、内核证据、power_guard、observer 与 powercap/wakeup-stats 命令",
+      "passed": true,
+      "duration_s": 0.5,
+      "evidence": {
+        "em_buckets": 8,
+        "idle_frac_x1000": 498,
+        "top_freq_residency_x1000": 7,
+        "guard_samples": 126,
+        "guard_baseline_restored": false,
+        "observer_log_dropped": 0,
+        "active_idle_slow": false,
+        "idle_freq_cap": [
+          false,
+          600000,
+          0
+        ],
+        "breaker_active": false,
+        "doze_fail_breaker": 3,
+        "powercap_khz": 0
+      }
+    }
+  ]
+}

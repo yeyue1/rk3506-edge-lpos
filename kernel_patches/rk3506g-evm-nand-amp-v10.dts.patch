@@ -1,0 +1,19 @@
+--- a/rk3506g-evm-nand-amp-v10.dts
++++ b/rk3506g-evm-nand-amp-v10.dts
+@@ -14,3 +14,16 @@
+ 		no-map;
+ 	};
+ };
++
++/* Enable Linux Kernel Energy Model (8-OPP power table for RK3506 Cortex-A7) */
++&cpu0 {
++	dynamic-power-coefficient = <120>;
++};
++
++&cpu1 {
++	dynamic-power-coefficient = <120>;
++};
++
++&cpu2 {
++	dynamic-power-coefficient = <120>;
++};

@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RK3506-EDGE-LPOS // 异构低功耗边缘操作系统监控控制台</title>
+  <link rel="stylesheet" href="/style.css?v=3.2" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-dot" id="conn-dot"></div>
+      <div>
+        <h1>RK3506 异构低功耗边缘系统控制台 <span class="ver">v3.3.0</span></h1>
+        <div class="subtitle">Cortex-A7 Linux 6.1 电源/Doze/Runtime PM/网口/USB/WAL 框架 &amp; Cortex-M0 32KB 片上 SRAM Tickless 哨兵</div>
+      </div>
+    </div>
+    <div class="topbar-right">
+      <span class="pill" id="conn-badge">正在连接...</span>
+      <span class="pill state-active" id="state-badge">状态: --</span>
+      <span class="pill" id="profile-badge">档位: --</span>
+      <a class="btn btn-outline" href="/api/perfetto/download" download>下载 .perfetto-trace</a>
+    </div>
+  </header>
+
+  <div id="sleep-banner" class="sleep-banner hidden">
+    开发板 USB 已暂时断开 — 当前正处于 OP-TEE ARMOFF_DDRPD 深度休眠态，Cortex-M0 32KB 片上 SRAM 哨兵仍在持续值守，等待自动唤醒重连...
+  </div>
+
+  <main class="grid">
+    <!-- 异构双核实时拓扑 -->
+    <section class="card span-12 topo-card">
+      <div class="topo-node a7-node">
+        <div class="node-hdr">
+          <span class="tag tag-cyan">主核 Cortex-A7 × 3 (Linux 6.1.118-lp)</span>
+          <span class="mono" id="topo-gov">调频策略: --</span>
+        </div>
+        <div class="topo-metrics">
+          <div><label>当前主频</label><strong id="topo-freq">-- MHz</strong></div>
+          <div><label>核心电压 VDD_ARM</label><strong id="topo-uv">-- mV</strong></div>
+          <div><label>在线核心数</label><strong id="topo-cores">-- / 3</strong></div>
+          <div><label>A7 片上结温</label><strong id="topo-a7-temp">-- °C</strong></div>
+          <div><label>估算动态功耗</label><strong id="topo-pw">-- mW</strong></div>
+        </div>
+      </div>
+
+      <div class="topo-link">
+        <div class="link-line"></div>
+        <div class="link-badge">
+          <div>异构通信 /dev/ttyRPMSG0 (CRC16)</div>
+          <div class="mono" id="topo-rtt">往返延迟: -- µs | 误码: 0</div>
+        </div>
+        <div class="link-line"></div>
+      </div>
+
+      <div class="topo-node m0-node">
+        <div class="node-hdr">
+          <span class="tag tag-emerald">协核 Cortex-M0 (32KB SRAM 0xFFF84000)</span>
+          <span class="mono" id="topo-m0-status">--</span>
+        </div>
+        <div class="topo-metrics">
+          <div><label>M0 32kHz时钟</label><strong id="topo-m0-ticks">-- 秒</strong></div>
+          <div><label>SRAM 直读结温</label><strong id="topo-m0-temp">-- °C</strong></div>
+          <div><label>SRAM 样本环</label><strong id="topo-m0-ring">-- / 48</strong></div>
+          <div><label>GPIO0_B7 脉冲</label><strong id="topo-m0-wakes">-- 次</strong></div>
+          <div><label>Tickless 中断 / 告警</label><strong id="topo-m0-alerts">--</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 核心指标卡 -->
+    <section class="card span-3 kpi">
+      <div class="kpi-label">SoC 实时估算功耗</div>
+      <div class="kpi-val cyan" id="kpi-pw">-- <small>mW</small></div>
+      <div class="kpi-sub" id="kpi-util">CPU 负载: --% | 中断: --/秒 | 活跃时钟: --</div>
+    </section>
+    <section class="card span-3 kpi">
+      <div class="kpi-label">OP-TEE 深度休眠 (ARMOFF_DDRPD)</div>
+      <div class="kpi-val emerald" id="kpi-susp">-- <small>次成功</small></div>
+      <div class="kpi-sub" id="kpi-susp-sub">失败: -- 次 | 框架编排周期: -- 次</div>
+    </section>
+    <section class="card span-3 kpi">
+      <div class="kpi-label">唤醒锁熔断与高温保护</div>
+      <div class="kpi-val amber" id="kpi-wl">-- <small>个持锁</small></div>
+      <div class="kpi-sub" id="kpi-wl-sub">泄漏强制回收: -- 次 | 高温限频: -- 次</div>
+    </section>
+    <section class="card span-3 kpi">
+      <div class="kpi-label">掉电安全 WAL 时序数据库</div>
+      <div class="kpi-val violet" id="kpi-tsdb">-- <small>条记录</small></div>
+      <div class="kpi-sub mono" id="kpi-tsdb-sub">目录: -- | 分段: -- | 断电修复: --</div>
+    </section>
+
+    <!-- Host-side 功耗分析 / 能耗归因 / 回归告警 -->
+    <section class="card span-12" id="analysis-panel">
+      <div class="card-hdr">
+        <h2>功耗分析诊断（Host 侧实时汇总 · 能耗归因 · 空闲/深睡驻留 · 回归告警）</h2>
+        <div class="btn-row">
+          <span class="mono" id="analysis-meta">样本: -- | 窗口: --s</span>
+          <button class="btn btn-outline btn-xs" onclick="refreshAnalysis()">刷新分析</button>
+          <a class="btn btn-outline btn-xs" href="/api/report?format=json" download>导出 JSON 报告</a>
+          <a class="btn btn-outline btn-xs" href="/api/report?format=csv" download>导出 CSV 报告</a>
+        </div>
+      </div>
+      <div class="bench-summary" id="analysis-kpis">
+        <div class="bench-kv">平均功率 <b id="an-avg">-- mW</b></div>
+        <div class="bench-kv">峰值功率 <b id="an-peak">-- mW</b></div>
+        <div class="bench-kv">估算能耗 <b id="an-energy">-- mJ</b></div>
+        <div class="bench-kv">平均负载 <b id="an-util">-- %</b></div>
+        <div class="bench-kv">空闲驻留 <b id="an-idle">-- %</b></div>
+        <div class="bench-kv">深睡占比 <b id="an-sleep-ratio">-- %</b></div>
+        <div class="bench-kv">深睡周期 <b id="an-sleep">-- 成功 / -- 失败</b></div>
+        <div class="bench-kv">功率回归 <b id="an-regression">--</b></div>
+      </div>
+      <div class="an-bars">
+        <div class="an-bar-row">
+          <span class="an-bar-label">空闲驻留率</span>
+          <div class="res-bar an-bar"><div class="res-fill" id="an-idle-bar" style="width:0%"></div></div>
+          <span class="mono" id="an-idle-bar-txt">--</span>
+        </div>
+        <div class="an-bar-row">
+          <span class="an-bar-label">深睡时长占比</span>
+          <div class="res-bar an-bar"><div class="res-fill" id="an-sleep-bar" style="width:0%;background:var(--emerald)"></div></div>
+          <span class="mono" id="an-sleep-bar-txt">--</span>
+        </div>
+      </div>
+      <div class="diag-banner ok" id="analysis-alerts">正在生成功耗分析基线...</div>
+      <div class="bench-summary" id="an-daemon-metrics" style="margin-top:10px;">
+        <div class="bench-kv">唤醒节拍 <b id="an-wake-ticks">--</b></div>
+        <div class="bench-kv">定时器/IPC/信号/超时 <b id="an-wake-split">--</b></div>
+        <div class="bench-kv">doze 空闲窗口 <b id="an-doze-windows">--</b></div>
+        <div class="bench-kv">降频上限 kHz <b id="an-cap">--</b></div>
+        <div class="bench-kv">采集周期 <b id="an-poll">-- ms</b></div>
+        <div class="bench-kv">证据空闲占比 <b id="an-ev-idle">-- %</b></div>
+        <div class="bench-kv">最高频驻留 <b id="an-ev-topfreq">--</b></div>
+        <div class="bench-kv">softirq/s <b id="an-ev-softirq">--</b></div>
+        <div class="bench-kv">EWMA 功率 <b id="an-guard-ewma">-- mW</b></div>
+        <div class="bench-kv">guard 告警 <b id="an-guard-alerts">--</b></div>
+        <div class="bench-kv">WAL pending/syncs <b id="an-wal">-- / --</b></div>
+        <div class="bench-kv">空闲跳过采集 <b id="an-skip">-- / --</b></div>
+      </div>
+      <div class="split-2" style="margin-top:10px;">
+        <div>
+          <div class="sub-hdr">进程级动态能耗排名（BatteryStats）</div>
+          <div class="table-wrap sm-table">
+            <table>
+              <thead><tr><th>PID</th><th>进程</th><th>CPU(ms)</th><th>CPU%</th><th>能耗 mJ</th><th>占比</th></tr></thead>
+              <tbody id="tbl-an-procs"></tbody>
+            </table>
+          </div>
+        </div>
+        <div>
+          <div class="sub-hdr">内核唤醒源 / IRQ 归因</div>
+          <div class="table-wrap sm-table">
+            <table>
+              <thead><tr><th>名称</th><th>60s 事件</th><th>累计 ms</th><th>次数</th></tr></thead>
+              <tbody id="tbl-an-wakeups"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+      <div class="sub-hdr" style="margin-top:10px;">只读 CLI 诊断（powercap get / evidence / guard / observer / wakeup / idle / top）</div>
+      <div class="btn-row" id="an-ctl-buttons">
+        <button class="btn btn-outline btn-xs" onclick="loadCtl('evidence')">证据 evidence</button>
+        <button class="btn btn-outline btn-xs" onclick="loadCtl('guard')">守护 guard</button>
+        <button class="btn btn-outline btn-xs" onclick="loadCtl('observer')">观察者 observer</button>
+        <button class="btn btn-outline btn-xs" onclick="loadCtl('powercap',['get'])">功耗上限 powercap</button>
+        <button class="btn btn-outline btn-xs" onclick="loadCtl('wakeup')">唤醒源 wakeup</button>
+        <button class="btn btn-outline btn-xs" onclick="loadCtl('idle')">空闲 idle</button>
+        <button class="btn btn-outline btn-xs" onclick="loadCtl('top')">进程归因 top</button>
+      </div>
+      <pre class="ctl-out mono" id="an-ctl-out">点击上方按钮获取只读诊断结果。</pre>
+    </section>
+
+    <!-- 实时趋势曲线 -->
+    <section class="card span-6">
+      <div class="card-hdr">
+        <h2>主核 DVFS 频率 (MHz)、核心电压 (mV) 与估算功耗 (mW) 实时曲线</h2>
+        <span class="legend">
+          <i class="dot cyan"></i>主频 MHz
+          <i class="dot amber"></i>电压 mV
+          <i class="dot emerald"></i>功耗 mW
+        </span>
+      </div>
+      <canvas id="chart-dvfs" height="210"></canvas>
+    </section>
+
+    <section class="card span-6">
+      <div class="card-hdr">
+        <h2>双核硬件结温监测 (A7 Linux 驱动 vs M0 片上 SRAM 直读寄存器)</h2>
+        <span class="legend">
+          <i class="dot rose"></i>A7 结温 °C
+          <i class="dot cyan"></i>M0 直读 °C
+          <i class="dot muted"></i>65°C 限频阈值
+        </span>
+      </div>
+      <canvas id="chart-temp" height="210"></canvas>
+    </section>
+
+    <!-- 内核 PELT 每核实时负载追踪与 Energy Model 能效表 -->
+    <section class="card span-6">
+      <div class="card-hdr">
+        <h2>内核 CFS/PELT 每核实时追踪 (cfs_rq[0..2]) &amp; Energy Model 能效表</h2>
+        <span class="mono" id="sched-caps">特性探测中...</span>
+      </div>
+      <div class="pelt-grid" id="pelt-grid"></div>
+      <div class="card-hdr" style="margin-top:8px;">
+        <span class="sub-hdr">3 核 PELT util_avg (0~1024, 32ms 半衰期) 实时曲线</span>
+        <span class="legend">
+          <i class="dot cyan"></i>CPU0
+          <i class="dot emerald"></i>CPU1
+          <i class="dot amber"></i>CPU2
+        </span>
+      </div>
+      <canvas id="chart-pelt" height="145"></canvas>
+      <div class="sub-hdr" style="margin-top:10px;">Linux Kernel Energy Model 8 档 OPP 能效与驻留分布 (/sys/kernel/debug/energy_model/cpu0)</div>
+      <div class="table-wrap sm-table">
+        <table>
+          <thead><tr><th>OPP 频率</th><th>EM 功耗</th><th>能效代价</th><th>实际驻留占比</th></tr></thead>
+          <tbody id="tbl-em"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 真实重负载压测与内核调度器实验室 -->
+    <section class="card span-6">
+      <div class="card-hdr">
+        <h2>真实重负载压测 &amp; 内核调度器实验室 (PELT / CFS / UtilClamp)</h2>
+        <span class="pill" id="bench-badge">压测引擎空闲</span>
+      </div>
+
+      <div class="ctrl-group">
+        <label>内核 CPUFreq 动态调频器切换（当前生效：<strong id="lab-gov-now" class="cyan mono">--</strong>；从固定档位切动态调频将自动进入均衡档位）</label>
+        <div class="btn-row">
+          <button class="btn" id="btn-gov-schedutil" onclick="setGovernor('schedutil')">schedutil (PELT 驱动)</button>
+          <button class="btn" id="btn-gov-ondemand" onclick="setGovernor('ondemand')">ondemand (轮询驱动)</button>
+          <button class="btn" id="btn-gov-conservative" onclick="setGovernor('conservative')">conservative (渐进调频)</button>
+        </div>
+      </div>
+
+      <div id="lab-toast" class="toast mono" style="margin-bottom:10px;">调度器实验室就绪：压测期间会自动接管频率并暂停 AUTO_DOZE，结束后恢复原档位...</div>
+
+      <div class="ctrl-group">
+        <label>真实硬件重负载与调度实验（全部为真线程/真硬件计算，非假数据注入）</label>
+        <div class="btn-row">
+          <button class="btn btn-danger" id="btn-bench-burn" onclick="runBench('burn')">3核 NEON+DDR 真实热烤机 (12秒)</button>
+          <button class="btn btn-primary" id="btn-bench-pelt" onclick="runBench('pelt')">PELT 方波对比 (schedutil vs ondemand)</button>
+          <button class="btn btn-warn" id="btn-bench-cfs" onclick="runBench('cfs')">CFS 权重公平性 &amp; P50/P99 尾延迟</button>
+          <button class="btn btn-ok" id="btn-bench-uclamp" onclick="runBench('uclamp')">UtilClamp 提频/封顶实测</button>
+          <button class="btn btn-primary" id="btn-bench-race" onclick="runBench('race')">Race-to-Idle 5档能效/EDP</button>
+          <button class="btn btn-outline" id="btn-bench-stop" onclick="stopBench()">停止压测</button>
+        </div>
+      </div>
+
+      <div class="sub-hdr">最近一次真实压测与调度器实测结果</div>
+      <div id="bench-report" class="bench-report">
+        <div class="muted-note">点击上方任意压测按钮，直接在 RK3506 开发板运行真实负载，左侧 PELT 曲线与顶部主频/温度会同步实时变化，完成后在此展示完整量化对照表。</div>
+      </div>
+    </section>
+
+    <!-- 交互控制面板 -->
+    <section class="card span-6">
+      <div class="card-hdr">
+        <h2>功耗档位控制、深度休眠编排与故障注入实验室</h2>
+        <span class="pill online" id="power-arb-badge">档位主控生效</span>
+      </div>
+
+      <div class="ctrl-group">
+        <label>电源策略档位（真实调节 DVFS 频点与多核热插拔）</label>
+        <div class="btn-row">
+          <button class="btn" id="btn-prof-perf" onclick="setProfile('PERFORMANCE')">性能模式 (3核 1.6G)</button>
+          <button class="btn" id="btn-prof-bal" onclick="setProfile('BALANCED')">均衡甜点 (3核 1.2G 899mV)</button>
+          <button class="btn" id="btn-prof-eco" onclick="setProfile('ECO')">节能模式 (1核 600M)</button>
+          <button class="btn" id="btn-prof-auto" onclick="setProfile('AUTO_DOZE')">自动休眠 (AUTO_DOZE)</button>
+        </div>
+      </div>
+
+      <div class="ctrl-group">
+        <label>故障注入与系统自愈验证</label>
+        <div class="btn-row">
+          <button class="btn btn-warn" id="btn-fault-leak" onclick="injectFault('leak')">注入唤醒锁泄漏 (8秒自动熔断)</button>
+          <button class="btn btn-danger" id="btn-fault-thermal" onclick="injectFault('thermal')">注入高温故障 78°C</button>
+          <button class="btn btn-danger" id="btn-fault-m0alert" onclick="injectFault('m0alert')">注入 M0 高温告警 + 脉冲</button>
+          <button class="btn btn-ok" id="btn-fault-clear" onclick="injectFault('clear')">清除全部故障</button>
+        </div>
+      </div>
+
+      <div class="ctrl-group split-row">
+        <div>
+          <label>Cortex-M0 32KB SRAM 哨兵指令</label>
+          <div class="btn-row">
+            <button class="btn" id="btn-m0-ping" onclick="m0Cmd('ping')">心跳探测</button>
+            <button class="btn" id="btn-m0-pulse" onclick="m0Cmd('pulse')">GPIO0_B7 脉冲</button>
+            <button class="btn" id="btn-m0-batch" onclick="m0Cmd('batch')">拉取样本环</button>
+            <button class="btn" id="btn-m0-rst" onclick="m0Cmd('rst')">重置计数</button>
+          </div>
+        </div>
+        <div>
+          <label>OP-TEE ARMOFF_DDRPD 深度休眠 (布防秒数)</label>
+          <div class="btn-row">
+            <input type="number" id="sleep-arm" value="10" min="4" max="14" class="inp-sm" />
+            <button class="btn btn-primary" id="btn-sleep" onclick="triggerSleep()">进入深度休眠</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="ctrl-group">
+        <label>用户态唤醒锁管理（联动同步内核 /sys/power/wake_lock，超时填 0 可触发 8 秒泄漏熔断）</label>
+        <div class="btn-row">
+          <input type="text" id="wl-name" value="demo_task" class="inp-md" placeholder="唤醒锁名称" />
+          <input type="number" id="wl-tmo" value="0" min="0" class="inp-sm" title="超时毫秒数，0 表示无限期用于测试泄漏熔断" />
+          <button class="btn" onclick="wlAction('acquire')">申请持锁</button>
+          <button class="btn btn-outline" onclick="wlAction('release')">释放持锁</button>
+        </div>
+      </div>
+
+      <div id="cmd-toast" class="toast mono">就绪，等待操作指令...</div>
+    </section>
+
+    <!-- 8通道 SARADC 与内核唤醒源审计 -->
+    <section class="card span-6">
+      <div class="card-hdr">
+        <h2>8 通道硬件 SARADC 电压监测 (iio:device0, 1.758 mV/LSB)</h2>
+        <span class="mono" id="mem-info">可用内存: -- / -- MB</span>
+      </div>
+      <div class="saradc-grid" id="saradc-grid"></div>
+      <div class="sub-hdr">内核活跃唤醒源审计 (/sys/kernel/debug/wakeup_sources)</div>
+      <div class="table-wrap sm-table">
+        <table>
+          <thead><tr><th>唤醒源名称</th><th>状态/次数</th><th>事件数</th><th>累计(ms)</th><th>单次最长(ms)</th></tr></thead>
+          <tbody id="tbl-audit"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 类 Android BatteryStats 进程级耗电归因 -->
+    <section class="card span-6">
+      <div class="card-hdr">
+        <h2>类 Android BatteryStats 进程级耗电归因与自动诊断</h2>
+        <div class="btn-row">
+          <span class="mono" id="bs-totals">窗口: --s | 总能耗: -- mJ</span>
+          <button class="btn btn-outline" id="btn-bs-reset" onclick="bsReset()">重置统计</button>
+        </div>
+      </div>
+      <div class="diag-banner ok" id="bs-diag">正在采集 /proc/&lt;pid&gt; 进程级动态能耗归因...</div>
+      <div class="sub-hdr" id="bs-wl-blame">唤醒锁耗电归责: 当前无持锁记录</div>
+      <div class="table-wrap sm-table">
+        <table>
+          <thead><tr><th>PID</th><th>进程名</th><th>CPU(ms)</th><th>瞬时CPU</th><th>上下文切换</th><th>内存(KB)</th><th>动态能耗 / 占比</th></tr></thead>
+          <tbody id="tbl-bs"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- AUTO_DOZE 自动深睡与 JobScheduler 后台任务合并调度 -->
+    <section class="card span-6">
+      <div class="card-hdr">
+        <h2>AUTO_DOZE 自动深睡状态机 &amp; JobScheduler 批量合并调度器</h2>
+        <span class="mono" id="doze-meta">退避周期: --s | 自动深睡: 0次</span>
+      </div>
+      <div class="doze-stepper" id="doze-stepper">
+        <div class="doze-step" data-st="ACTIVE">ACTIVE<br><small>活跃运行</small></div>
+        <div class="doze-step" data-st="ECO">ECO<br><small>单核节能</small></div>
+        <div class="doze-step" data-st="IDLE_PENDING">IDLE_PENDING<br><small>3秒预检</small></div>
+        <div class="doze-step" data-st="DEEP_DOZE">DEEP_DOZE<br><small>OP-TEE深睡</small></div>
+        <div class="doze-step" data-st="MAINTENANCE">MAINTENANCE<br><small>批量维护窗</small></div>
+      </div>
+      <div class="ctrl-group" style="margin-top:8px;">
+        <div class="btn-row">
+          <button class="btn btn-primary" id="btn-job-preset" onclick="jobPreset()">添加 30s/60s/90s 示例任务</button>
+          <button class="btn btn-ok" id="btn-job-run" onclick="jobRunDue()">立即执行合并维护窗</button>
+          <button class="btn btn-outline" id="btn-job-reset" onclick="jobReset()">重置调度统计</button>
+          <span class="mono" id="job-kpi" style="margin-left:auto;">唤醒节省: --%</span>
+        </div>
+      </div>
+      <div class="table-wrap sm-table">
+        <table>
+          <thead><tr><th>任务名</th><th>动作</th><th>周期/弹性</th><th>执行/合并</th><th>距截止</th><th>操作</th></tr></thead>
+          <tbody id="tbl-jobs"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Perfetto 系统级微秒追踪录制（原生 Protobuf .perfetto-trace，两档零轮询录制） -->
+    <section class="card span-12">
+      <div class="card-hdr">
+        <h2>Perfetto 系统级微秒功耗与调度追踪（原生二进制 .perfetto-trace）</h2>
+        <div class="btn-row">
+          <span class="pill" id="pf-badge">待命（平时 0 开销）</span>
+          <a class="btn btn-primary btn-xs" id="btn-pf-download" href="/api/perfetto/download" download>下载最新 .perfetto-trace</a>
+          <a class="btn btn-outline btn-xs" href="https://ui.perfetto.dev" target="_blank" rel="noopener">打开 ui.perfetto.dev ↗</a>
+        </div>
+      </div>
+      <div class="ctrl-group" style="margin-bottom:8px;">
+        <div class="btn-row">
+          <button class="btn btn-primary" id="btn-pf-full" onclick="startPerfetto('full', 10)">① 全量调度+功耗 (10s · 对标实验C)</button>
+          <button class="btn btn-ok" id="btn-pf-power" onclick="startPerfetto('power', 30)">② 轻量功耗/跨深睡 (30s · &lt;0.5%开销)</button>
+          <select id="pf-mode" class="inp-md" style="width:185px;">
+            <option value="full">全量调度+功耗 (3~30s)</option>
+            <option value="power">轻量功耗/跨深睡 (5~120s)</option>
+          </select>
+          <input type="number" id="pf-dur" value="10" min="3" max="120" class="inp-sm" title="录制秒数" />
+          <button class="btn btn-outline" id="btn-pf-custom" onclick="startPerfettoCustom()">按自定义参数录制</button>
+        </div>
+      </div>
+      <div class="muted-note" style="margin-bottom:8px;">
+        录制窗口内自动暂停 Web ADB 轮询、纯写内核 per-CPU 内存环（全量 2MB/核、轻量 512KB/核），结束后自动清空并缩回 64KB 释放内存，离线打包成含 <code>FtraceEventBundle + ProcessTree + LPOS 电压/功率/M0/深睡轨道</code> 的标准 <code>.perfetto-trace</code>。
+      </div>
+      <div id="pf-summary" class="bench-report" style="min-height:110px;max-height:240px;">
+        <div class="muted-note">点击上方 ① 或 ② 开始真机抓取；完成后在此直接显示事件计数、每核调频/C-state、Top 线程与 Top IRQ，并可一键下载拖入 <b>ui.perfetto.dev</b>。</div>
+      </div>
+    </section>
+
+    <!-- 动态外设 Runtime PM、GMAC0 网口与多源硬件唤醒矩阵 -->
+    <section class="card span-12">
+      <div class="card-hdr">
+        <h2>动态外设 Runtime PM 电源域联动、GMAC0 以太网口 &amp; 多源硬件唤醒矩阵</h2>
+        <div class="btn-row" id="devpm-wake-bar">
+          <span class="pill online" id="wk-m0">M0 GPIO0_B7: --</span>
+          <button class="btn btn-xs" id="btn-wk-usb" onclick="toggleWakeup('usb2_phy')">USB0/1 硬件唤醒: --</button>
+          <button class="btn btn-xs" id="btn-wk-uart" onclick="toggleWakeup('uart0')">UART0 串口唤醒: --</button>
+          <span class="pill" id="eth0-badge">网口 eth0: --</span>
+          <button class="btn btn-outline btn-xs" id="btn-eth-autodown" onclick="toggleEthAutodown()">ECO 无网线自动休眠: --</button>
+        </div>
+      </div>
+      <div class="muted-note" style="margin-bottom:6px;">顶部唤醒开关 = <b>系统深度休眠 (OP-TEE ARMOFF_DDRPD) 硬件唤醒源</b>；下表 Runtime PM = <b>A7 运行期单个外设空闲自动关时钟/局部休眠</b>。</div>
+      <div class="table-wrap sm-table" style="max-height:220px;">
+        <table>
+          <thead><tr><th>设备ID</th><th>硬件外设名称</th><th>电源策略 (control)</th><th>实时状态</th><th>Runtime PM 休眠驻留比</th><th>深睡唤醒</th><th>动态控制</th></tr></thead>
+          <tbody id="tbl-devpm"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Wakeup Storm 差分诊断与 BlackBox 低功耗黑匣子 -->
+    <section class="card span-12">
+      <div class="card-hdr">
+        <h2>Wakeup Storm 唤醒风暴差分诊断 &amp; BlackBox 30 秒低功耗黑匣子故障回放</h2>
+        <div class="btn-row">
+          <span class="pill online" id="diag-status-badge">诊断状态: OK</span>
+          <button class="btn btn-warn" id="btn-bb-capture" onclick="bbCapture()">立即冻结当前 30 秒现场</button>
+        </div>
+      </div>
+      <div class="split-2">
+        <div>
+          <div class="diag-banner ok" id="diag-alerts">60 秒滑动差分基线正常：未检测到唤醒风暴、IRQ 洪峰或休眠失败。</div>
+          <div class="sub-hdr">Top-6 内核硬件中断差分速率 (/proc/interrupts)</div>
+          <div class="table-wrap sm-table">
+            <table>
+              <thead><tr><th>IRQ号</th><th>硬件中断名称</th><th>瞬时(/秒)</th><th>60秒增量</th></tr></thead>
+              <tbody id="tbl-diag-irq"></tbody>
+            </table>
+          </div>
+        </div>
+        <div>
+          <div class="sub-hdr" id="bb-meta">BlackBox 滚动飞行记录仪 (30s 预故障环 / 最多持久化 10 份原子故障包)</div>
+          <div class="table-wrap sm-table">
+            <table>
+              <thead><tr><th>编号</th><th>触发原因</th><th>文件名</th><th>大小</th><th>回放</th></tr></thead>
+              <tbody id="tbl-bb"></tbody>
+            </table>
+          </div>
+          <pre id="bb-viewer" class="bb-viewer mono">点击右侧任意故障包的「查看」按钮，或点击右上角「立即冻结当前 30 秒现场」查看完整预故障追踪 JSON...</pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- 底部 WAL 时序数据库持久化表 -->
+    <section class="card span-4">
+      <div class="card-hdr"><h2>WAL 时序库系统事件日志</h2></div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>开机(秒)</th><th>事件类型</th><th>详情</th></tr></thead>
+          <tbody id="tbl-events"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card span-4">
+      <div class="card-hdr"><h2>M0 片上 SRAM 回传温度样本</h2></div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>M0 时刻</th><th>ADC 原码</th><th>结温 °C</th><th>状态标志</th></tr></thead>
+          <tbody id="tbl-m0"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card span-4">
+      <div class="card-hdr"><h2>OP-TEE 深度休眠历史记录</h2></div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>序号</th><th>时长(ms)</th><th>M0 计数</th><th>回传样本</th><th>成功</th></tr></thead>
+          <tbody id="tbl-sleeps"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="/app.js?v=3.7"></script>
+</body>
+</html>

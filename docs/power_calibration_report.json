@@ -1,0 +1,68 @@
+{
+  "timestamp": "2026-12-26T10:41:28",
+  "mode": "probe_template_baseline",
+  "note": "Replace meas_mw in docs/power_calibration_points.csv with real multimeter/INA226 readings and run --csv docs/power_calibration_points.csv --apply --persist",
+  "csv_template": "docs/power_calibration_points.csv",
+  "p_base_mw": 145.24,
+  "p_core_mw": 65.03,
+  "p_base_int": 145,
+  "p_core_int": 65,
+  "r2": 1.0,
+  "mae_mw": 0.06,
+  "rmse_mw": 0.08,
+  "max_rel_err_pct": 0.06,
+  "points": [
+    {
+      "label": "ECO_1C_600M_IDLE",
+      "cores": 1,
+      "freq_khz": 600000,
+      "vdd_uv": 898860,
+      "util_x10": 80,
+      "model_est_mw": 159,
+      "meas_mw": 159,
+      "dvfs_x": 0.2131,
+      "pred_mw": 159.09,
+      "err_mw": 0.09,
+      "rel_err_pct": 0.06
+    },
+    {
+      "label": "BALANCED_3C_1200M_IDLE",
+      "cores": 3,
+      "freq_khz": 1008000,
+      "vdd_uv": 898860,
+      "util_x10": 13,
+      "model_est_mw": 206,
+      "meas_mw": 206,
+      "dvfs_x": 0.9324,
+      "pred_mw": 205.87,
+      "err_mw": -0.13,
+      "rel_err_pct": 0.06
+    },
+    {
+      "label": "PERF_3C_1608M_IDLE",
+      "cores": 3,
+      "freq_khz": 1608000,
+      "vdd_uv": 1072810,
+      "util_x10": 13,
+      "model_est_mw": 283,
+      "meas_mw": 283,
+      "dvfs_x": 2.1187,
+      "pred_mw": 283.03,
+      "err_mw": 0.03,
+      "rel_err_pct": 0.01
+    },
+    {
+      "label": "PERF_3C_1608M_BURN",
+      "cores": 3,
+      "freq_khz": 1608000,
+      "vdd_uv": 1072810,
+      "util_x10": 1000,
+      "model_est_mw": 591,
+      "meas_mw": 591,
+      "dvfs_x": 6.8544,
+      "pred_mw": 591.01,
+      "err_mw": 0.01,
+      "rel_err_pct": 0.0
+    }
+  ]
+}

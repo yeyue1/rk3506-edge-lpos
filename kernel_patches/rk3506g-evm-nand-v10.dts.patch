@@ -1,0 +1,71 @@
+--- a/rk3506g-evm-nand-v10.dts
++++ b/rk3506g-evm-nand-v10.dts
+@@ -8,7 +8,7 @@
+ #include "rk3506.dtsi"
+ #include "rk3506g-evm-nand-v10.dtsi"
+ // #include "rk3506g-evm-nand-800x480-rgb.dtsi"
+-#include "rk3506g-evm-nand-mipi.dtsi"
++// [LP-M2] disabled headless mipi
+ 
+ / {
+ 	model = "Rockchip RK3506G(QFN128) Module V10 Board";
+@@ -92,3 +92,59 @@
+ 	status = "okay";
+ };
+ */
++
++/* [LP-M3] Dynamic Peripheral Runtime PM + Multi-Source Wakeup (Ethernet + USB Host + RGA2 restored) */
++&backlight { status = "disabled"; };
++&hym8563 { status = "disabled"; };
++&cma { size = <0x800000>; };
++&tsadc { status = "okay"; };
++&saradc { vref-supply = <&vcc_1v8>; status = "okay"; };
++
++/* Real onboard peripherals restored for Linux Runtime PM & power-profile dynamic control */
++&gmac0 { status = "okay"; };
++&rga2 { status = "okay"; };
++&usb2phy {
++	wakeup-source;
++	status = "okay";
++};
++&u2phy_otg0 { status = "okay"; };
++&u2phy_otg1 { status = "okay"; };
++&usb20_otg0 { status = "okay"; };
++&usb20_otg1 { status = "okay"; };
++
++/* Official RK3506 Suspend Guide v1.1.0:
++ * - ARMOFF_DDRPD + LOG_CLK_ALIVE + GPLL_ALIVE + PMU_BUS_CLK_HS keeps M0 32kHz & UART0/USB wakeup alive
++ * - Multi-source hardware wakeup: GPIO0 (M0 GPIO0_B7), UART0 (COM7), USB0 OTG, USB1 Host, PMU timeout failsafe
++ * - GPIO1_B1 (gmac0 PHY_RST) removed from sleep-io-config so stmmac manages PHY cleanly */
++&rockchip_suspend {
++	rockchip,sleep-mode-config = <
++		(0
++		| RKPM_ARMOFF_DDRPD
++		| RKPM_PWM0_CH0_REGULATOR
++		| RKPM_LOG_CLK_ALIVE
++		| RKPM_GPLL_ALIVE
++		| RKPM_PMU_BUS_CLK_HS
++		)
++	>;
++	rockchip,wakeup-config = <
++		(0
++		| RKPM_GPIO0_WAKEUP_EN
++		| RKPM_GPIO1_SHADOW_WAKEUP_EN
++		| RKPM_UART0_WAKEUP_EN
++		| RKPM_USB0_DET_WAKEUP_EN
++		| RKPM_USB1_DET_WAKEUP_EN
++		| RKPM_PMU_TIMEOUT_EN
++		)
++	>;
++	rockchip,sleep-io-config = <
++		0xff950208 0x0c000800 /* GPIO0_C5 PULL_DOWN */
++		0xff660214 0x00300020 /* GPIO1_B2 (unused gmac1) PULL_DOWN; GPIO1_B1 left to gmac0 */
++		0xff950200 0x0f000a00 /* GPIO0_A4 + GPIO0_A5 PULL_DOWN */
++	>;
++	rockchip,sleep-debug-en = <
++		(0
++		| RKPM_DBG_CLK_UNGATE
++		| RKPM_DBG_TIMEOUT_S(15)
++		)
++	>;
++};

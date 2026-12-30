@@ -1,0 +1,85 @@
+{
+  "project": "rk3506-edge-lpos",
+  "timestamp": "2026-12-26T10:41:28",
+  "total_duration_s": 42.8,
+  "overall_passed": true,
+  "m0_rpmsg_stress": {
+    "frames_sent": 60,
+    "frames_ok": 60,
+    "frames_fail": 0,
+    "crc_errors_delta": 0,
+    "rtt_p50_us": 571.0,
+    "rtt_p95_us": 638.35,
+    "rtt_p99_us": 664.84,
+    "rtt_max_us": 679.0,
+    "passed": true
+  },
+  "cpu_hotplug_stress": {
+    "cycles": 6,
+    "passed_cycles": 6,
+    "p50_ms": 631.95,
+    "p95_ms": 672.58,
+    "passed": true
+  },
+  "wakelock_stress": {
+    "pairs": 12,
+    "passed_pairs": 12,
+    "leaked_after": 0,
+    "passed": true
+  },
+  "deep_sleep_stress": {
+    "cycles": 3,
+    "passed_cycles": 3,
+    "success_rate_pct": 100.0,
+    "arm_sec": 5,
+    "wake_overhead_p50_ms": 86.0,
+    "wake_overhead_p95_ms": 87.8,
+    "wake_overhead_p99_ms": 87.96,
+    "total_m0_samples_drained": 7,
+    "rounds": [
+      {
+        "round": 1,
+        "ok": true,
+        "duration_ms": 5082,
+        "m0_elapsed_ms": 5094,
+        "wake_overhead_ms": 82,
+        "m0_timer_irqs_delta": 5,
+        "m0_samples_drained": 2
+      },
+      {
+        "round": 2,
+        "ok": true,
+        "duration_ms": 5088,
+        "m0_elapsed_ms": 5100,
+        "wake_overhead_ms": 88,
+        "m0_timer_irqs_delta": 5,
+        "m0_samples_drained": 2
+      },
+      {
+        "round": 3,
+        "ok": true,
+        "duration_ms": 5086,
+        "m0_elapsed_ms": 5099,
+        "wake_overhead_ms": 86,
+        "m0_timer_irqs_delta": 5,
+        "m0_samples_drained": 3
+      }
+    ],
+    "passed": true
+  },
+  "daemon_memory_guard": {
+    "passed": true,
+    "daemons": {
+      "lpos_powerd": {
+        "before_kb": 604,
+        "after_kb": 604,
+        "delta_kb": 0
+      },
+      "lpos_telemetryd": {
+        "before_kb": 1136,
+        "after_kb": 1136,
+        "delta_kb": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,4669 @@
+{
+  "traceEvents": [
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 307744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 307744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 307744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 307744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 37.01,
+        "M0_SRAM_C": 38.2
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 308744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 308744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 308744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 308744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 37.61,
+        "M0_SRAM_C": 38.2
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 309744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 309744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 309744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 309744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 37.01,
+        "M0_SRAM_C": 38.2
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 310744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 310744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 310744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 310744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 37.01,
+        "M0_SRAM_C": 37.6
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 311744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 311744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 311744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 311744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 37.01,
+        "M0_SRAM_C": 37.6
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 312744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 312744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 312744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 312744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 37.01,
+        "M0_SRAM_C": 37.6
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 313744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 313744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 313744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 313744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 37.01,
+        "M0_SRAM_C": 37.6
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 314744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 314744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 314744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 314744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 37.01,
+        "M0_SRAM_C": 37.6
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 315744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 315744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 315744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 315744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 37.01,
+        "M0_SRAM_C": 37.6
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 316744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 316744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 316744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 316744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 37.01,
+        "M0_SRAM_C": 37.6
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 317744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 317744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 317744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 317744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 37.01,
+        "M0_SRAM_C": 37.6
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 318744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 318744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 318744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 318744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 37.01,
+        "M0_SRAM_C": 37.6
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 319744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 319744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 319744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 319744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 37.01,
+        "M0_SRAM_C": 37.6
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 320744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 320744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 320744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 320744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 37.01,
+        "M0_SRAM_C": 37.6
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 321744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 321744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 321744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 321744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 37.01,
+        "M0_SRAM_C": 37.6
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 322744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 322744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 322744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 322744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 37.01,
+        "M0_SRAM_C": 37.6
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 323744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 323744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 323744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 323744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 37.01,
+        "M0_SRAM_C": 37.6
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 324744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 324744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 324744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 324744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 37.01,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 325744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 325744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 325744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 325744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 37.01,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 326744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 326744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 326744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 326744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 327744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 327744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 327744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 327744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 328744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 328744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 328744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 328744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 329744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 329744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 329744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 329744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 330744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 330744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 330744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 330744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 37.01,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 331744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 331744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 331744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 331744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 332744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 332744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 332744000,
+      "pid": 1,
+      "args": {
+        "mW": 180
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 332744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 333744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 333744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 333744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 333744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 334744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 334744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 334744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 334744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 335744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 335744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 335744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 335744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 336744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 336744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 336744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 336744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 337744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 337744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 337744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 337744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 338744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 338744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 338744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 338744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 339744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 339744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 339744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 339744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 340744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 340744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 340744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 340744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 37.01,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 341744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 341744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 341744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 341744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 342744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 342744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 342744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 342744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 37.01,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 343744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 343744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 343744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 343744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 37.01,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 344744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 344744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 344744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 344744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 345744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 345744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 345744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 345744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 346744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 346744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 346744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 346744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 37.01,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 347744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 347744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 347744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 347744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 348744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 348744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 348744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 348744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 349744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 349744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 349744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 349744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 350744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 350744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 350744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 350744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 351744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 351744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 351744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 351744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 352744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 352744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 352744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 352744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 353744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 353744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 353744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 353744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 37.01,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 354744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 354744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 354744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 354744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 355744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 355744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 355744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 355744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 356744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 356744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 356744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 356744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 357744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 357744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 357744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 357744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 358744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 358744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 358744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 358744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 359744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 359744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 359744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 359744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 360744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 360744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 360744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 360744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 361744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 361744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 361744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 361744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 362744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 362744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 362744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 362744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 363744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 363744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 363744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 363744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 364744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 364744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 364744000,
+      "pid": 1,
+      "args": {
+        "mW": 180
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 364744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 365744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 365744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 365744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 365744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 366744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 366744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 366744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 366744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 37.01,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 367744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 367744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 367744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 367744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 368744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 368744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 368744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 368744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 37.01,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 369744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 369744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 369744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 369744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 370744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 370744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 370744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 370744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 37.01,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 371744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 371744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 371744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 371744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 372744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 372744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 372744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 372744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 373744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 373744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 373744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 373744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 37.01,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 374744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 374744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 374744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 374744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 37.01,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 375744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 375744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 375744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 375744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 37.01,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 376744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 376744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 376744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 376744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 377744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 377744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 377744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 377744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 37.01,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 378744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 378744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 378744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 378744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 379744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 379744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 379744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 379744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 380744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 380744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 380744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 380744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 381744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 381744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 381744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 381744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 382744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 382744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 382744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 382744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 383744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 383744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 383744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 383744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 384744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 384744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 384744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 384744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 385744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 385744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 385744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 385744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 386744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 386744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 386744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 386744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 387744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 387744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 387744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 387744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 388744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 388744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 388744000,
+      "pid": 1,
+      "args": {
+        "mW": 180
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 388744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 37.01,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 389744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 389744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 389744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 389744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 390744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 390744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 390744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 390744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 391744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 391744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 391744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 391744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 392744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 392744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 392744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 392744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 393744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 393744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 393744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 393744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 394744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 394744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 394744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 394744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 395744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 395744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 395744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 395744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 396744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 396744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 396744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 396744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 37.01,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 397744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 397744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 397744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 397744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 398744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 398744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 398744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 398744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 399744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 399744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 399744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 399744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 400744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 400744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 400744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 400744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 401744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 401744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 401744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 401744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 402744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 402744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 402744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 402744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 403744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 403744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 403744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 403744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 404744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 404744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 404744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 404744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 37.01,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 405744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 405744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 405744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 405744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 406744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 406744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 406744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 406744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 407744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 407744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 407744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 407744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 408744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 408744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 408744000,
+      "pid": 1,
+      "args": {
+        "mW": 180
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 408744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 409744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 409744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 409744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 409744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 410744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 410744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 410744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 410744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 411744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 411744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 411744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 411744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 412744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 412744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 412744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 412744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 413744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 413744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 413744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 413744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 414744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 414744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 414744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 414744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 415744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 415744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 415744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 415744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 416744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 416744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 416744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 416744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 417744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 417744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 417744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 417744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 418744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 418744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 418744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 418744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 419744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 419744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 419744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 419744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 420744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 420744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 420744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 420744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 421744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 421744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 421744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 421744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 422744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 422744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 422744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 422744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 423744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 423744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 423744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 423744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 37.01,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 424744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 424744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 424744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 424744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 425744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 425744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 425744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 425744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "CPU_Freq_MHz",
+      "ph": "C",
+      "ts": 426744000,
+      "pid": 1,
+      "args": {
+        "MHz": 600.0
+      }
+    },
+    {
+      "name": "VDD_ARM_mV",
+      "ph": "C",
+      "ts": 426744000,
+      "pid": 1,
+      "args": {
+        "mV": 898.9
+      }
+    },
+    {
+      "name": "Est_Power_mW",
+      "ph": "C",
+      "ts": 426744000,
+      "pid": 1,
+      "args": {
+        "mW": 181
+      }
+    },
+    {
+      "name": "Temp_C",
+      "ph": "C",
+      "ts": 426744000,
+      "pid": 2,
+      "args": {
+        "A7_C": 36.41,
+        "M0_SRAM_C": 37.0
+      }
+    },
+    {
+      "name": "M0_ONLINE: M0 32KB SRAM sentinel handshake OK",
+      "ph": "i",
+      "s": "g",
+      "ts": 3791000,
+      "pid": 3,
+      "tid": 1
+    },
+    {
+      "name": "BOOT: lpos_powerd started",
+      "ph": "i",
+      "s": "g",
+      "ts": 3791000,
+      "pid": 3,
+      "tid": 1
+    },
+    {
+      "name": "M0_ONLINE: M0 32KB SRAM sentinel handshake OK",
+      "ph": "i",
+      "s": "g",
+      "ts": 75618000,
+      "pid": 3,
+      "tid": 1
+    },
+    {
+      "name": "BOOT: lpos_powerd started",
+      "ph": "i",
+      "s": "g",
+      "ts": 75619000,
+      "pid": 3,
+      "tid": 1
+    },
+    {
+      "name": "M0_ONLINE: M0 32KB SRAM sentinel handshake OK",
+      "ph": "i",
+      "s": "g",
+      "ts": 132985000,
+      "pid": 3,
+      "tid": 1
+    },
+    {
+      "name": "BOOT: lpos_powerd started",
+      "ph": "i",
+      "s": "g",
+      "ts": 132986000,
+      "pid": 3,
+      "tid": 1
+    },
+    {
+      "name": "M0_ONLINE: M0 32KB SRAM sentinel handshake OK",
+      "ph": "i",
+      "s": "g",
+      "ts": 245754000,
+      "pid": 3,
+      "tid": 1
+    },
+    {
+      "name": "BOOT: lpos_powerd started",
+      "ph": "i",
+      "s": "g",
+      "ts": 245755000,
+      "pid": 3,
+      "tid": 1
+    },
+    {
+      "name": "M0_PULSE: manual GPIO0_B7 wake pulse fired",
+      "ph": "i",
+      "s": "g",
+      "ts": 268535000,
+      "pid": 3,
+      "tid": 1
+    },
+    {
+      "name": "PROFILE: profile=ECO",
+      "ph": "i",
+      "s": "g",
+      "ts": 268742000,
+      "pid": 3,
+      "tid": 1
+    },
+    {
+      "name": "STATE_CHG: ACTIVE -> ECO (profile=ECO)",
+      "ph": "i",
+      "s": "g",
+      "ts": 268742000,
+      "pid": 3,
+      "tid": 1
+    },
+    {
+      "name": "PROFILE: profile=PERFORMANCE",
+      "ph": "i",
+      "s": "g",
+      "ts": 270570000,
+      "pid": 3,
+      "tid": 1
+    },
+    {
+      "name": "STATE_CHG: ECO -> ACTIVE (profile=PERFORMANCE)",
+      "ph": "i",
+      "s": "g",
+      "ts": 270571000,
+      "pid": 3,
+      "tid": 1
+    },
+    {
+      "name": "PROFILE: profile=BALANCED",
+      "ph": "i",
+      "s": "g",
+      "ts": 272276000,
+      "pid": 3,
+      "tid": 1
+    },
+    {
+      "name": "WL_ACQ: acquire lpos_e2e_leak timeout_ms=0 kernel=1",
+      "ph": "i",
+      "s": "g",
+      "ts": 274089000,
+      "pid": 3,
+      "tid": 1
+    },
+    {
+      "name": "WL_RECLAIM: leak breaker reclaimed lpos_e2e_leak (8667ms)",
+      "ph": "i",
+      "s": "g",
+      "ts": 282767000,
+      "pid": 3,
+      "tid": 1
+    },
+    {
+      "name": "THERMAL_TRIP: temp=78000mC >= high=65000mC (sim=1)",
+      "ph": "i",
+      "s": "g",
+      "ts": 284143000,
+      "pid": 3,
+      "tid": 1
+    },
+    {
+      "name": "STATE_CHG: ACTIVE -> THERMAL_THROTTLE (thermal_high)",
+      "ph": "i",
+      "s": "g",
+      "ts": 284143000,
+      "pid": 3,
+      "tid": 1
+    },
+    {
+      "name": "THERMAL_RECOVER: temp=37006mC <= recover=55000mC",
+      "ph": "i",
+      "s": "g",
+      "ts": 285986000,
+      "pid": 3,
+      "tid": 1
+    },
+    {
+      "name": "STATE_CHG: THERMAL_THROTTLE -> ACTIVE (thermal_recover)",
+      "ph": "i",
+      "s": "g",
+      "ts": 285987000,
+      "pid": 3,
+      "tid": 1
+    },
+    {
+      "name": "M0_SIMALERT: fault-injected M0 over-temp alert + GPIO pulse",
+      "ph": "i",
+      "s": "g",
+      "ts": 287773000,
+      "pid": 3,
+      "tid": 1
+    },
+    {
+      "name": "M0_BATCH: drained 32 M0 SRAM samples into WAL TSDB",
+      "ph": "i",
+      "s": "g",
+      "ts": 287893000,
+      "pid": 3,
+      "tid": 1
+    },
+    {
+      "name": "STATE_CHG: ACTIVE -> DEEP_DOZE (enter_mem_suspend)",
+      "ph": "i",
+      "s": "g",
+      "ts": 290731000,
+      "pid": 3,
+      "tid": 1
+    },
+    {
+      "name": "M0_BATCH: drained 2 M0 SRAM samples into WAL TSDB",
+      "ph": "i",
+      "s": "g",
+      "ts": 295824000,
+      "pid": 3,
+      "tid": 1
+    },
+    {
+      "name": "STATE_CHG: DEEP_DOZE -> ACTIVE (resume_from_mem)",
+      "ph": "i",
+      "s": "g",
+      "ts": 295833000,
+      "pid": 3,
+      "tid": 1
+    },
+    {
+      "name": "OPTEE_ARMOFF_DDRPD_#1",
+      "cat": "power",
+      "ph": "X",
+      "ts": 290737000,
+      "dur": 5072000,
+      "pid": 1,
+      "tid": 1,
+      "args": {
+        "boot_ms": 295809,
+        "seq": 1,
+        "duration_ms": 5072,
+        "m0_before": 290,
+        "m0_after": 290,
+        "drained": 2,
+        "susp_ok": 1,
+        "susp_fail": 0,
+        "result": 0
+      }
+    }
+  ],
+  "displayTimeUnit": "ms",
+  "metadata": {
+    "project": "rk3506-edge-lpos",
+    "exported_at": "2026-12-25T16:49:22"
+  }
+}

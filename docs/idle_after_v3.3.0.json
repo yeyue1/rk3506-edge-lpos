@@ -1,0 +1,66 @@
+{
+  "label": "v3.3.0",
+  "timestamp": "2026-12-30T17:12:17",
+  "window_s": 20.18,
+  "cpu_pct": {
+    "user": 0.31,
+    "system": 1.39,
+    "iowait": 0.03,
+    "irq": 0.0,
+    "softirq": 0.0,
+    "idle": 98.26
+  },
+  "irq_total_per_s": 142.23,
+  "top_irqs_per_s": {
+    "27": 86.06,
+    "IPI3": 27.2,
+    "71": 15.85,
+    "IPI5": 3.77,
+    "64": 3.27,
+    "68": 3.27,
+    "61": 0.84,
+    "IPI2": 0.79,
+    "69": 0.59,
+    "70": 0.59
+  },
+  "daemons": {
+    "lpos_powerd": {
+      "pid": 2244,
+      "utime_ticks": 0,
+      "stime_ticks": 22,
+      "cpu_pct_of_one_core": 1.09,
+      "voluntary_ctxt_per_s": 19.03,
+      "nonvoluntary_ctxt_per_s": 0.1
+    },
+    "lpos_telemetryd": {
+      "pid": 2249,
+      "utime_ticks": 12,
+      "stime_ticks": 54,
+      "cpu_pct_of_one_core": 3.27,
+      "voluntary_ctxt_per_s": 18.23,
+      "nonvoluntary_ctxt_per_s": 4.56
+    }
+  },
+  "time_in_state_delta": {
+    "600000": 0,
+    "800000": 0,
+    "1008000": 1836,
+    "1200000": 182,
+    "1296000": 0,
+    "1416000": 0,
+    "1512000": 0,
+    "1608000": 0
+  },
+  "suspend_stats_delta": {
+    "success": 0,
+    "fail": 0,
+    "failed_freeze": 0,
+    "failed_prepare": 0,
+    "failed_suspend": 0,
+    "failed_suspend_late": 0,
+    "failed_suspend_noirq": 0,
+    "failed_resume": 0,
+    "failed_resume_early": 0,
+    "failed_resume_noirq": 0
+  }
+}

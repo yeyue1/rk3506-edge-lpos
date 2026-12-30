@@ -1,0 +1,168 @@
+[
+  {
+    "label": "Proof_4s",
+    "sleep_s": 4,
+    "result": {
+      "ok": true,
+      "result": 0,
+      "cycle": 1,
+      "duration_ms": 5646,
+      "m0_armed_s": 4,
+      "m0_ticks_before": 31,
+      "m0_ticks_after": 37,
+      "m0_elapsed_ms": 5658,
+      "m0_timer_irqs_delta": 3,
+      "m0_wake_pulses_delta": 1,
+      "m0_survived": true,
+      "pre_drained": 8,
+      "m0_samples_drained": 3,
+      "suspend_success": 1,
+      "suspend_fail": 0
+    },
+    "in_sleep_samples": [
+      {
+        "boot_ms": 33194,
+        "tick_s": 33,
+        "temp_raw": 525,
+        "temp_mc": 38200,
+        "flags": 5
+      },
+      {
+        "boot_ms": 33194,
+        "tick_s": 35,
+        "temp_raw": 525,
+        "temp_mc": 38200,
+        "flags": 5
+      },
+      {
+        "boot_ms": 33194,
+        "tick_s": 37,
+        "temp_raw": 525,
+        "temp_mc": 38200,
+        "flags": 36
+      }
+    ],
+    "optee_uart": [
+      "suspend-mode: armoff_ddrpd, 24m, pwm0_ch0_regulator, log_clk_alive, gpll_alive, pmu_bus_clk_hs",
+      "debug-mode: dbg_clk_ungate, timeout_15s",
+      "wakeup-en: gpio0_int, gpio1_shadow_int, pmu_timeout_int",
+      "wakeup-pmu: gpio0_int",
+      "wakeup-gpio: gpio0_b7",
+      "wakeup-irq: 32",
+      "Wfi-total: 5.466s (this: 5.466s)"
+    ]
+  },
+  {
+    "label": "Proof_6s",
+    "sleep_s": 6,
+    "result": {
+      "ok": true,
+      "result": 0,
+      "cycle": 2,
+      "duration_ms": 6556,
+      "m0_armed_s": 6,
+      "m0_ticks_before": 44,
+      "m0_ticks_after": 51,
+      "m0_elapsed_ms": 6568,
+      "m0_timer_irqs_delta": 4,
+      "m0_wake_pulses_delta": 1,
+      "m0_survived": true,
+      "pre_drained": 3,
+      "m0_samples_drained": 3,
+      "suspend_success": 2,
+      "suspend_fail": 0
+    },
+    "in_sleep_samples": [
+      {
+        "boot_ms": 47195,
+        "tick_s": 47,
+        "temp_raw": 526,
+        "temp_mc": 38800,
+        "flags": 5
+      },
+      {
+        "boot_ms": 47195,
+        "tick_s": 49,
+        "temp_raw": 526,
+        "temp_mc": 38800,
+        "flags": 5
+      },
+      {
+        "boot_ms": 47195,
+        "tick_s": 51,
+        "temp_raw": 526,
+        "temp_mc": 38800,
+        "flags": 36
+      }
+    ],
+    "optee_uart": [
+      "suspend-mode: armoff_ddrpd, 24m, pwm0_ch0_regulator, log_clk_alive, gpll_alive, pmu_bus_clk_hs",
+      "debug-mode: dbg_clk_ungate, timeout_15s",
+      "wakeup-en: gpio0_int, gpio1_shadow_int, pmu_timeout_int",
+      "wakeup-pmu: gpio0_int",
+      "wakeup-gpio: gpio0_b7",
+      "wakeup-irq: 32",
+      "Wfi-total: 11.868s (this: 6.402s)"
+    ]
+  },
+  {
+    "label": "Proof_9s",
+    "sleep_s": 9,
+    "result": {
+      "ok": true,
+      "result": 0,
+      "cycle": 3,
+      "duration_ms": 9086,
+      "m0_armed_s": 9,
+      "m0_ticks_before": 57,
+      "m0_ticks_after": 66,
+      "m0_elapsed_ms": 9098,
+      "m0_timer_irqs_delta": 9,
+      "m0_wake_pulses_delta": 1,
+      "m0_survived": true,
+      "pre_drained": 3,
+      "m0_samples_drained": 4,
+      "suspend_success": 3,
+      "suspend_fail": 0
+    },
+    "in_sleep_samples": [
+      {
+        "boot_ms": 62849,
+        "tick_s": 59,
+        "temp_raw": 527,
+        "temp_mc": 39400,
+        "flags": 5
+      },
+      {
+        "boot_ms": 62849,
+        "tick_s": 61,
+        "temp_raw": 527,
+        "temp_mc": 39400,
+        "flags": 5
+      },
+      {
+        "boot_ms": 62849,
+        "tick_s": 63,
+        "temp_raw": 527,
+        "temp_mc": 39400,
+        "flags": 5
+      },
+      {
+        "boot_ms": 62849,
+        "tick_s": 65,
+        "temp_raw": 527,
+        "temp_mc": 39400,
+        "flags": 5
+      }
+    ],
+    "optee_uart": [
+      "suspend-mode: armoff_ddrpd, 24m, pwm0_ch0_regulator, log_clk_alive, gpll_alive, pmu_bus_clk_hs",
+      "debug-mode: dbg_clk_ungate, timeout_15s",
+      "wakeup-en: gpio0_int, gpio1_shadow_int, pmu_timeout_int",
+      "wakeup-pmu: gpio0_int",
+      "wakeup-gpio: gpio0_b7",
+      "wakeup-irq: 32",
+      "Wfi-total: 20.794s (this: 8.926s)"
+    ]
+  }
+]

@@ -1,0 +1,89 @@
+#!/bin/sh
+# SysV init script for rk3506-edge-lpos (/etc/init.d/S90lpos)
+
+LPOS_HOME="/userdata/lpos"
+POWERD_BIN="$LPOS_HOME/bin/lpos_powerd"
+TELEMD_BIN="$LPOS_HOME/bin/lpos_telemetryd"
+CONF="$LPOS_HOME/etc/lpos.conf"
+POWERD_PID="/var/run/lpos_powerd.pid"
+TELEMD_PID="/var/run/lpos_telemetryd.pid"
+
+# Wait up to $1 seconds for the SD card mountpoint to be a real mount (a block
+# device distinct from the rootfs backing /mnt) and writable. The TSDB primary
+# lives on the card; starting the daemons before it races mount used to fork one
+# WAL onto the UBIFS fallback while the other stayed on the card.
+wait_for_sdcard() {
+    timeout=${1:-10}
+    i=0
+    while [ "$i" -lt "$timeout" ]; do
+        sd_dev=$(stat -c %d /mnt/sdcard 2>/dev/null || true)
+        mnt_dev=$(stat -c %d /mnt 2>/dev/null || true)
+        if [ -n "$sd_dev" ] && [ "$sd_dev" != "$mnt_dev" ]; then
+            mkdir -p /mnt/sdcard/lpos/tsdb 2>/dev/null && return 0
+        fi
+        sleep 1
+        i=$((i + 1))
+    done
+    echo "SD card /mnt/sdcard not ready after ${timeout}s; continuing with fallback storage"
+    return 1
+}
+
+start() {
+    mkdir -p "$LPOS_HOME/log" "$LPOS_HOME/tsdb" /var/run
+    wait_for_sdcard 10
+    if [ -f "$POWERD_PID" ] && kill -0 "$(cat "$POWERD_PID")" 2>/dev/null; then
+        echo "lpos_powerd already running (pid $(cat "$POWERD_PID"))"
+    else
+        echo "Starting lpos_powerd..."
+        start-stop-daemon -S -b -m -p "$POWERD_PID" -x "$POWERD_BIN" -- -c "$CONF" </dev/null >/dev/null 2>&1
+        sleep 1
+    fi
+
+    if [ -f "$TELEMD_PID" ] && kill -0 "$(cat "$TELEMD_PID")" 2>/dev/null; then
+        echo "lpos_telemetryd already running (pid $(cat "$TELEMD_PID"))"
+    else
+        echo "Starting lpos_telemetryd..."
+        start-stop-daemon -S -b -m -p "$TELEMD_PID" -x "$TELEMD_BIN" -- -c "$CONF" </dev/null >/dev/null 2>&1
+    fi
+    echo "rk3506-edge-lpos started."
+}
+
+stop() {
+    for pf in "$TELEMD_PID" "$POWERD_PID"; do
+        if [ -f "$pf" ]; then
+            pid=$(cat "$pf")
+            if kill -0 "$pid" 2>/dev/null; then
+                kill -TERM "$pid" 2>/dev/null
+                sleep 1
+                kill -0 "$pid" 2>/dev/null && kill -KILL "$pid" 2>/dev/null
+            fi
+            rm -f "$pf"
+        fi
+    done
+    killall lpos_telemetryd lpos_powerd 2>/dev/null || true
+    rm -f /var/run/lpos_powerd.sock /var/run/lpos_telemetryd.sock
+    echo "rk3506-edge-lpos stopped."
+}
+
+status() {
+    rc=0
+    for item in "lpos_powerd:$POWERD_PID" "lpos_telemetryd:$TELEMD_PID"; do
+        name=${item%%:*}
+        pf=${item#*:}
+        if [ -f "$pf" ] && kill -0 "$(cat "$pf")" 2>/dev/null; then
+            echo "$name: RUNNING (pid $(cat "$pf"))"
+        else
+            echo "$name: STOPPED"
+            rc=1
+        fi
+    done
+    return $rc
+}
+
+case "$1" in
+    start)   start ;;
+    stop)    stop ;;
+    restart) stop; start ;;
+    status)  status ;;
+    *)       echo "Usage: $0 {start|stop|restart|status}"; exit 1 ;;
+esac
